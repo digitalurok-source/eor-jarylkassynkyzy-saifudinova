@@ -1,0 +1,1 @@
+# eor-jarylkassynkyzy-saifudinova
