@@ -5,10 +5,10 @@
 <title>Мәтіндік және графикалық редакторларда жұмыс жасау — ЦОР</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&subset=cyrillic,cyrillic-ext,latin,latin-ext&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f5f2ea;--card:#fffefa;--ink:#16161c;--mut:#6b6a72;--line:#dcd7ca;--c:#0aa7e6;--m:#ea2a82;--y:#ffd21f;--k:#16161c;--on:#fffefa;--fs:18px;
---h:'Manrope','Segoe UI',system-ui,sans-serif;--s:'Source Serif 4',Georgia,'Times New Roman',serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+--h:'Fira Sans','Segoe UI','Noto Sans',Arial,system-ui,sans-serif;--s:'Lora','Noto Serif',Georgia,'Times New Roman',serif;--mono:'Fira Sans','Segoe UI','Noto Sans',Arial,system-ui,sans-serif;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0e0f13;--card:#16171d;--ink:#eeece4;--mut:#9a98a3;--line:#2b2c35;--c:#35c3ff;--m:#ff4f9d;--y:#ffd93d;--k:#eeece4;--on:#0e0f13;color-scheme:dark}:root:not([data-theme="light"]) .cc{mix-blend-mode:screen}}
 :root[data-theme="dark"]{--paper:#0e0f13;--card:#16171d;--ink:#eeece4;--mut:#9a98a3;--line:#2b2c35;--c:#35c3ff;--m:#ff4f9d;--y:#ffd93d;--k:#eeece4;--on:#0e0f13;color-scheme:dark}
@@ -73,7 +73,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:po
 .rev{opacity:0;transform:translateY(18px);filter:blur(5px);transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1),filter .6s}.rev.v{opacity:1;transform:none;filter:none}
 .ag{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}@media(max-width:760px){.ag{grid-template-columns:1fr}}
 .au{display:grid;grid-template-columns:130px 1fr;gap:18px 22px;padding:24px;background:var(--card);border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--m)}.au:nth-child(2){box-shadow:8px 8px 0 var(--c)}
-.au .ai{align-self:center}.au small{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}.au h3{margin:6px 0 8px;font:800 21px/1.2 var(--h)}.au p{margin:0;font:400 14.5px/1.55 var(--s);color:var(--mut)}
+.au .ai{align-self:center}.au small{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}.au h3{margin:6px 0 8px;font:800 21px/1.2 var(--h)}.au p{margin:0;font:400 14.5px/1.55 var(--s);color:var(--mut)}.au p+p{margin-top:8px}.au p.cat{display:inline-block;margin-top:14px;padding:5px 12px;border:1.5px solid var(--ink);font:700 12px/1.3 var(--h);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:color-mix(in srgb,var(--y) 28%,transparent)}
 .slot{position:relative;display:grid;place-items:center;overflow:hidden;cursor:pointer;border:1.5px dashed var(--ink);background:color-mix(in srgb,var(--y) 14%,transparent);font:700 11px var(--mono);letter-spacing:.06em;text-align:center;transition:.3s}.slot:hover{background:color-mix(in srgb,var(--y) 32%,transparent)}
 .slot b{display:block;font:800 26px var(--h)}.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.slot.has{border-style:solid;cursor:zoom-in}.slot.has span{display:none}
 .ph{aspect-ratio:4/5}.cert{grid-column:1/-1;aspect-ratio:16/9}.cert.has img{object-fit:contain;background:#fff}
@@ -149,7 +149,7 @@ th{background:var(--k);color:var(--on);text-align:left;padding:.65em .85em;font-
 <div class="stats" id="stats"></div></div>
 <div class="hart"><svg viewBox="0 0 400 400" aria-hidden="true"><g><circle class="cc" cx="150" cy="150" r="105" fill="var(--c)"/><circle class="cc b" cx="250" cy="150" r="105" fill="var(--m)"/><circle class="cc c" cx="200" cy="235" r="105" fill="var(--y)"/></g>
 <g stroke="var(--ink)" fill="none" stroke-width="2"><circle cx="200" cy="190" r="178" stroke-dasharray="2 10" stroke-linecap="round"/><g class="spin"><circle cx="200" cy="190" r="24"/><path d="M200 146v88M156 190h88"/></g></g>
-<text x="200" y="392" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" letter-spacing="7" fill="var(--ink)">C · M · Y · K</text></svg></div>
+<text x="200" y="392" text-anchor="middle" font-family="Fira Sans,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="7" fill="var(--ink)">C · M · Y · K</text></svg></div>
 </section>
 <div class="strip"></div>
 <section class="sect" id="partsec"><div class="sh rev"><span>§ 01</span><h2>Бөлімдер</h2></div><div id="parts"></div></section>
@@ -1742,10 +1742,10 @@ addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
 // authors
 const AU=[
-{n:'Жарылқасынқызы Жұлдыз',r:'Алматы қаласы Принтмедиа технологиялар колледжінің өндірістік оқыту шебері, техникалық ғылымдар магистрі.',e:'Педагогикалық еңбек өтілі 15 жыл.',ph:'Автор 1.png',ct:'Удостоверение 1.png'},
-{n:'Сайфудинова Молдир Телмановна',r:'Алматы қаласы Принтмедиа технологиялар колледжінің өндірістік оқыту шебері, техникалық ғылымдар магистрі.',e:'Педагогикалық еңбек өтілі 12 жыл.',ph:'Автор 2.png',ct:'Удостоверение 2.png'}];
+{n:'Жарылқасынқызы Жұлдыз',r:['Тест тапсырмаларын құрастырушы','Jas skills бағдарламасы бойынша қалалық конкурстарға арналған тапсырмалар мен бағалау критерийлерін құрастырушы (Графикалық дизайн құзыреттілігі бойынша)'],e:'Педагог-сарапшы',ph:'Автор 1.png',ct:'Удостоверение 1.png'},
+{n:'Сайфудинова Молдир Телмановна',r:['World skills бағдарламасы бойынша республикалық конкурстарға арналған тапсырмалар мен бағалау критерийлерін құрастырушы (Графикалық дизайн құзыреттілігі бойынша)'],e:'Педагог-модератор',ph:'Автор 2.png',ct:'Удостоверение 2.png'}];
 const slot=(cls,src,txt)=>`<label class="slot ${cls} has"><input type="file" accept="image/*" hidden><span><b>＋</b>${txt}</span><img src="${encodeURI(src)}" alt="" onerror="var l=this.parentNode;l.classList.remove('has');this.remove()"></label>`;
-$('#ag').innerHTML=AU.map((u,i)=>`<article class="au rev">${slot('ph',u.ph,'Фото қосу')}<div class="ai"><small>Автор · 0${i+1}</small><h3>${u.n}</h3><p>${u.r}<br>${u.e}</p></div>${slot('cert',u.ct,'Куәлік / сертификат қосу')}</article>`).join('');
+$('#ag').innerHTML=AU.map((u,i)=>`<article class="au rev">${slot('ph',u.ph,'Фото қосу')}<div class="ai"><small>Автор · 0${i+1}</small><h3>${u.n}</h3>${u.r.map(x=>`<p>${x}</p>`).join('')}<p class="cat">${u.e}</p></div>${slot('cert',u.ct,'Куәлік / сертификат қосу')}</article>`).join('');
 $$('.slot input').forEach(inp=>inp.onchange=()=>{const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const s=inp.parentNode;let im=s.querySelector('img');if(!im){im=new Image();im.alt='';s.append(im)}im.src=r.result;s.classList.add('has')};r.readAsDataURL(f)});
 // quiz
 function quiz(){let st={};try{st=JSON.parse(localStorage.getItem('umk-q')||'{}')}catch(e){}
@@ -1754,7 +1754,7 @@ el.innerHTML=`<div class="qbar"><span><b id="qa">0</b> / ${N} жауап · <b i
 const cards=$$('#qz .qc');
 const paint=i=>{const c=cards[i],j=st[i],a=QZ[i].a;c.classList.add('done');const o=c.querySelectorAll('.op');if(j===a)o[j].classList.add('ok');else{o[j].classList.add('no');o[a].classList.add('hint')}};
 const upd=()=>{const k=Object.keys(st),r=k.filter(i=>st[i]===QZ[i].a).length;$('#qa').textContent=k.length;$('#qo').textContent=r;$('#qpi').style.width=(k.length/N*100)+'%';const res=$('#qres');
-if(k.length===N){const p=Math.round(r/N*100);res.innerHTML=`<div class="res"><svg viewBox="0 0 120 120"><circle class="tr" cx="60" cy="60" r="52"/><circle class="fg" id="rg" cx="60" cy="60" r="52"/><text x="60" y="68" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="26" fill="var(--ink)">${p}%</text></svg><div><h3>${p>=85?'Тамаша нәтиже!':p>=60?'Жақсы нәтиже':'Тақырыпты қайталап шығыңыз'}</h3><p>${r} / ${N} сұраққа дұрыс жауап бердіңіз.</p></div></div>`;requestAnimationFrame(()=>requestAnimationFrame(()=>{$('#rg').style.strokeDashoffset=327*(1-p/100)}))}else res.innerHTML=''};
+if(k.length===N){const p=Math.round(r/N*100);res.innerHTML=`<div class="res"><svg viewBox="0 0 120 120"><circle class="tr" cx="60" cy="60" r="52"/><circle class="fg" id="rg" cx="60" cy="60" r="52"/><text x="60" y="68" text-anchor="middle" font-family="Fira Sans,Arial,sans-serif" font-weight="800" font-size="26" fill="var(--ink)">${p}%</text></svg><div><h3>${p>=85?'Тамаша нәтиже!':p>=60?'Жақсы нәтиже':'Тақырыпты қайталап шығыңыз'}</h3><p>${r} / ${N} сұраққа дұрыс жауап бердіңіз.</p></div></div>`;requestAnimationFrame(()=>requestAnimationFrame(()=>{$('#rg').style.strokeDashoffset=327*(1-p/100)}))}else res.innerHTML=''};
 Object.keys(st).forEach(i=>cards[i]&&paint(i));upd();
 el.onclick=e=>{const b=e.target.closest('.op');if(b){const i=+b.closest('.qc').dataset.i;if(st[i]!=null)return;st[i]=+b.dataset.j;paint(i);upd();try{localStorage.setItem('umk-q',JSON.stringify(st))}catch(x){}}else if(e.target.closest('#qrs')){st={};try{localStorage.removeItem('umk-q')}catch(x){}$$('#qz .qc').forEach(c=>{c.classList.remove('done');c.querySelectorAll('.op').forEach(o=>o.className='op')});upd();scrollTo({top:0,behavior:'smooth'})}};
 cards.forEach(c=>ro.observe(c))}
